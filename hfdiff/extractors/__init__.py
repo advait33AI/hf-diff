@@ -1,0 +1,4 @@
+from hfdiff.extractors.architecture import extract_architecture
+from hfdiff.extractors.size import extract_size_info
+from hfdiff.extractors.tokenizer import extract_tokenizer_info
+from hfdiff.extractors.benchmarks import extract_benchmarks
